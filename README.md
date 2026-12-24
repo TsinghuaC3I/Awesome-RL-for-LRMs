@@ -521,6 +521,7 @@ We organize the survey into five main sections:
 
 | Date | Name | Title | Paper | Github |
 |:-:|:-:|:-|:-:|:-:|
+| 2026-12 | `opsgym` | opsgym: Procedural Operations-Research Tasks with Exact, Solver-Checked Verifiers | - | [![GitHub Stars](https://img.shields.io/github/stars/skelf-labs/opsgym?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/skelf-labs/opsgym) |
 | 2025-06 | `ProtoReasoning` | ProtoReasoning: Prototypes as the Foundation for Generalizable Reasoning in LLMs | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2506.15211) | - |
 | 2025-05 | `SynLogic` | SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2505.19641) | [![GitHub Stars](https://img.shields.io/github/stars/MiniMax-AI/SynLogic?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/MiniMax-AI/SynLogic) |
 | 2025-05 | `Reasoning Gym` | REASONING GYM: Reasoning Environments for Reinforcement Learning with Verifiable Rewards | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2505.24760) | [![GitHub Stars](https://img.shields.io/github/stars/open-thought/reasoning-gym?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/open-thought/reasoning-gym) |
