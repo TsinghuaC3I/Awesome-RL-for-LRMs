@@ -507,6 +507,7 @@ We organize the survey into five main sections:
 
 | Date | Name | Title | Paper | Github |
 |:-:|:-:|:-|:-:|:-:|
+| 2026-11 | `CAEL Verified Reasoning` | CAEL Verified Reasoning: 2M synthetic reasoning problems with computed answers, a generator and a rule-based checker | [![Paper](https://img.shields.io/badge/Paper-6772E5?style=for-the-badge)](https://huggingface.co/datasets/vynly/cael-verified-reasoning) | [![GitHub Stars](https://img.shields.io/github/stars/Vovala14/CAEL?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/Vovala14/CAEL/tree/main/datasets/verified_reasoning) |
 | 2025-08 | `Graph-R1` | Graph-R1: Unleashing LLM Reasoning with NP-Hard Graph Problem | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2508.17387) | - |
 | 2025-06 | `RewardAnything` | RewardAnything: Generalizable Principle-Following Reward Models | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2506.03637) | [![Blog](https://img.shields.io/badge/Blog-1F4E79?style=for-the-badge)](https://zhuohaoyu.github.io/RewardAnything/) |
 | 2025-06 | `guru-RL-92k` | Revisiting Reinforcement Learning for LLM Reasoning from A Cross-Domain Perspective | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2506.14965) | - |
