@@ -611,6 +611,7 @@ We organize the survey into five main sections:
 
 | Date | Name | Title | Paper | Github |
 |:-:|:-:|:-|:-:|:-:|
+| 2026-05 | `A³` | Learning CLI Agents with Structured Action Credit under Selective Observation (NeurIPS 2026) | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2605.08013) | [![GitHub Stars](https://img.shields.io/github/stars/Hoyant-Su/Agentic-RL-A3?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/Hoyant-Su/Agentic-RL-A3) |
 | 2025-09 | - | Reinforcement Learning for Machine Learning Engineering Agents | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2509.01684) | - |
 | 2025-09 | - | Advancing SLM Tool-Use Capability using Reinforcement Learning | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2509.04518) | - |
 | 2025-09 | `SimpleTIR` | SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2509.02479) | [![GitHub Stars](https://img.shields.io/github/stars/ltzheng/SimpleTIR?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/ltzheng/SimpleTIR) |
